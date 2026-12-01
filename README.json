@@ -17,11 +17,11 @@
                 "id": 197205035,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T09:43:06Z",
-                "open_issues": 33,
+                "last_commit": "2026-11-30T09:53:25Z",
+                "open_issues": 36,
                 "owner": "DIYgod",
                 "repo": "RSSHub-Radar",
-                "stars": 7437,
+                "stars": 7436,
                 "topics": [
                   "browser-extension",
                   "chrome-extension",
@@ -55,7 +55,7 @@
                 "open_issues": 14,
                 "owner": "AboutRSS",
                 "repo": "ALL-about-RSS",
-                "stars": 5964,
+                "stars": 5965,
                 "topics": [
                   "all-in-one",
                   "apps",
@@ -140,11 +140,11 @@
             "id": 127769231,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T13:51:25Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-01T06:50:43Z",
+            "open_issues": 15,
             "owner": "DIYgod",
             "repo": "RSSHub",
-            "stars": 47450,
+            "stars": 47473,
             "topics": [
               "bilibili",
               "douban",
@@ -174,7 +174,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:11:52.833Z",
+    "last_updated": "2026-12-01T07:47:41.279Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎯 精选 RSSHub 实用路由推荐，让你的 RSS 阅读更高效！",
@@ -182,11 +182,11 @@
       "id": 1137362287,
       "language": "HTML",
       "license": "CC0-1.0",
-      "last_commit": "2026-11-23T10:14:56Z",
-      "open_issues": 1,
+      "last_commit": "2026-11-30T10:59:04Z",
+      "open_issues": 2,
       "owner": "JackyST0",
       "repo": "awesome-rsshub-routes",
-      "stars": 963,
+      "stars": 964,
       "topics": [
         "awesome",
         "awesome-list",
@@ -195,7 +195,7 @@
         "rsshub"
       ]
     },
-    "original_repository_sha": "ef1fc7adb7f037b0be5eb5ed1b8feb07dddbf1e9",
+    "original_repository_sha": "a2c8594079db1ea0649c7bd0a6fdc5457cb4a9ff",
     "enhanced_repository": "enhansome/enhansome-rsshub-routes",
     "enhanced_repository_description": null,
     "title": "Awesome RSSHub Routes with stars"
