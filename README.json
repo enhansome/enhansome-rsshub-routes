@@ -21,7 +21,7 @@
                 "open_issues": 36,
                 "owner": "DIYgod",
                 "repo": "RSSHub-Radar",
-                "stars": 7436,
+                "stars": 7438,
                 "topics": [
                   "browser-extension",
                   "chrome-extension",
@@ -52,7 +52,7 @@
                 "language": "Python",
                 "license": "CC-BY-4.0",
                 "last_commit": "2026-11-07T14:40:59Z",
-                "open_issues": 14,
+                "open_issues": 16,
                 "owner": "AboutRSS",
                 "repo": "ALL-about-RSS",
                 "stars": 5965,
@@ -105,10 +105,10 @@
             "language": "TypeScript",
             "license": "BSD-3-Clause",
             "last_commit": "2026-10-29T21:21:13Z",
-            "open_issues": 377,
+            "open_issues": 378,
             "owner": "yang991178",
             "repo": "fluent-reader",
-            "stars": 9817,
+            "stars": 9820,
             "topics": [
               "electron",
               "linux",
@@ -140,11 +140,11 @@
             "id": 127769231,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T06:50:43Z",
-            "open_issues": 15,
+            "last_commit": "2026-12-02T14:24:32Z",
+            "open_issues": 18,
             "owner": "DIYgod",
             "repo": "RSSHub",
-            "stars": 47473,
+            "stars": 47494,
             "topics": [
               "bilibili",
               "douban",
@@ -174,7 +174,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:47:41.279Z",
+    "last_updated": "2026-12-02T14:29:45.919Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎯 精选 RSSHub 实用路由推荐，让你的 RSS 阅读更高效！",
@@ -186,7 +186,7 @@
       "open_issues": 2,
       "owner": "JackyST0",
       "repo": "awesome-rsshub-routes",
-      "stars": 964,
+      "stars": 965,
       "topics": [
         "awesome",
         "awesome-list",
